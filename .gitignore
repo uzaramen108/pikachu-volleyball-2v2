@@ -1,0 +1,10 @@
+dist/
+node_modules/
+analytics.html
+.firebase/
+.firebaserc
+firebase.json
+
+# Local browser-test outputs
+.test-artifacts/
+.offline-replay-*.log
